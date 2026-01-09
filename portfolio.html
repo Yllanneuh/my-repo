@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio - Projets réalisés et cas d'études. Découvrez les sites web et applications que j'ai développés.">
+  <meta name="keywords" content="portfolio, projets web, cas d'études, sites réalisés">
+  <link rel="canonical" href="https://developpeur-freelance.fr/portfolio.html">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Portfolio - Projets Web et Cas d'Études</title>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">💻 Dev Freelance</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À Propos</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Accueil</a> > <strong>Portfolio</strong>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Mes Projets et Réalisations</h1>
+      <p>47 projets livrés. Découvrez ce que j'ai créé pour d'autres clients.</p>
+    </div>
+  </section>
+
+  <main>
+    <section>
+      <div class="container">
+        <h2>Projets Sélectionnés</h2>
+        <p>Voici une sélection de projets représentatifs. Les autres clients préfèrent rester discrets pour des raisons confidentielles.</p>
+
+        <!-- Projet 1 -->
+        <div class="card" style="margin: 2.5rem 0;">
+          <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1.5rem;">
+            <div>
+              <h3 style="margin-top: 0;">🛒 Plateforme E-Commerce Chimie B2B</h3>
+              <p style="margin: 0.5rem 0 0; color: #6b7280; font-size: 0.95rem;">Client : Distributeur spécialisé | Secteur : Chimie industrielle</p>
+            </div>
+            <span style="background: #fef3c7; color: #d97706; padding: 0.5rem 1rem; border-radius: 6px; font-size: 0.85rem; font-weight: 600;">+340% CA</span>
+          </div>
+          
+          <h4>Situation Initiale</h4>
+          <p>Petit distributeur chimique vendait exclusivement par appel téléphonique. Aucune présence web. Pertes de clients potentiels incapables de passer commande en ligne.</p>
+
+          <h4>Solution Développée</h4>
+          <ul class="services-list">
+            <li>Boutique WooCommerce custom avec 1200+ produits</li>
+            <li>Intégration API temps réel vers l'ERP existant (gestion stock automatique)</li>
+            <li>Système de tarification B2B (prix dégressifs par volume)</li>
+            <li>Formulaire devis automatisé pour grands volumes</li>
+            <li>Dashboard analytique pour suivre ventes par client</li>
+          </ul>
+
+          <h4>Détails Techniques</h4>
+          <p style="color: #6b7280; font-size: 0.95rem;"><strong>Stack :</strong> WordPress + WooCommerce | PHP custom | MySQL | REST API | Intégration OAuth</p>
+          <p style="color: #6b7280; font-size: 0.95rem;"><strong>Performance :</strong> Lighthouse 92 | Temps chargement : 1.2s | 99.9% uptime</p>
+
+          <h4>Résultats Mesurés</h4>
+          <ul class="services-list">
+            <li>+340% augmentation chiffre d'affaires sur 6 mois</li>
+            <li>15% des ventes maintenant via site (60% si on compte devis)</li>
+            <li>Réduction 30% du temps commercial (pas besoin de gérer appels simples)</li>
+            <li>Expansion géographique : vente en Belgique et Suisse (avant impossible)</li>
+          </ul>
+
+          <p style="margin-top: 1.5rem; color: #2563eb; font-weight: 600;">📞 Client toujours en contrat maintenance mensuelle | Recommandé 2 nouveaux clients depuis</p>
+        </div>
+
+        <!-- Projet 2 -->
+        <div class="card" style="margin: 2.5rem 0;">
+          <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1.5rem;">
+            <div>
+              <h3 style="margin-top: 0;">🚀 MVP SaaS Automation Marketing</h3>
+              <p style="margin: 0.5rem 0 0; color: #6b7280; font-size: 0.95rem;">Client : Startup | Levée de fonds : 500k€ seed</p>
+            </div>
+            <span style="background: #dbeafe; color: #1e40af; padding: 0.5rem 1rem; border-radius: 6px; font-size: 0.85rem; font-weight: 600;">MVP 2 mois</span>
+          </div>
+
+          <h4>Le Défi</h4>
+          <p>3 co-founders avec une excellente idée (automation email marketing hyper-personnalisée) mais aucun développeur. Budget limité. Besoin de MVP viable en 2 mois maximum pour pitcher aux investisseurs.</p>
+
+          <h4>Approche</h4>
+          <ul class="services-list">
+            <li>Architecture MVP légère : React + Firebase (pas de serveur à gérer)</li>
+            <li>UI/UX pensée pour product-led growth (facile à essayer)</li>
+            <li>Intégration Stripe pour paiement (subscription model)</li>
+            <li>Swagger API documentation pour futures intégrations</li>
+            <li>Monitoring complet (Sentry + DataDog)</li>
+          </ul>
+
+          <h4>Stack Technique</h4>
+          <p style="color: #6b7280; font-size: 0.95rem;"><strong>Frontend :</strong> React 18 + Vite | Tailwind CSS | Zod (validation)</p>
+          <p style="color: #6b7280; font-size: 0.95rem;"><strong>Backend :</strong> Firebase Firestore + Cloud Functions | Stripe API | SendGrid</p>
+          <p style="color: #6b7280; font-size: 0.95rem;"><strong>DevOps :</strong> GitHub Actions | Vercel deployment | Environment management</p>
+
+          <h4>Résultats</h4>
+          <ul class="services-list">
+            <li>MVP livré pile à l'heure (jour 60 exactement)</li>
+            <li>200 early users premier mois</li>
+            <li>Startup a levé 500k€ seed avec MVP comme preuve de concept</li>
+            <li>Performance excellente : 98/100 Lighthouse</li>
+          </ul>
+
+          <p style="margin-top: 1.5rem; color: #2563eb; font-weight: 600;">➡️ Conservé comme developer contractor pour scaling | Contrat long terme depuis 18 mois</p>
+        </div>
+
+        <!-- Projet 3 -->
+        <div class="card" style="margin: 2.5rem 0;">
+          <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1.5rem;">
+            <div>
+              <h3 style="margin-top: 0;">🏠 Refonte Site Agence Immobilière</h3>
+              <p style="margin: 0.5rem 0 0; color: #6b7280; font-size: 0.95rem;">Client : Agence immobilière indépendante | Région : Rhône-Alpes</p>
+            </div>
+            <span style="background: #fef3c7; color: #d97706; padding: 0.5rem 1rem; border-radius: 6px; font-size: 0.85rem; font-weight: 600;">12x trafic organique</span>
+          </div>
+
+          <h4>Problème Initial</h4>
+          <p>Site développé en 2008 (PHP), aucune optimisation SEO. Sur 50+ mots-clés locaux pertinents (ex: "agence immobilière Lyon"), zéro présence Google. Trafic quasi nul. Pertes énormes d'opportunités.</p>
+
+          <h4>Solution : Refonte Complète</h4>
+          <ul class="services-list">
+            <li>Architecture Next.js avec SSR (meilleur pour SEO)</li>
+            <li>Migration 1200+ annonces immobilières depuis ancien CMS</li>
+            <li>Structure technique SEO pensée (schema.org LocalBusiness, breadcrumbs, balises sémantiques)</li>
+            <li>Blog intégré (pas de blog = pas de SEO long terme)</li>
+            <li>Performance optimale (Lighthouse 96)</li>
+            <li>Mobile first (70% du trafic immo vient du mobile)</li>
+          </ul>
+
+          <h4>Stack & Optimisations</h4>
+          <p style="color: #6b7280; font-size: 0.95rem;"><strong>Tech :</strong> Next.js 13 | Postgres | Vercel</p>
+          <p style="color: #6b7280; font-size: 0.95rem;"><strong>SEO Technique :</strong> Sitemap XML 1200+ URLs | 404 redirects | Meta tags optimisés | Open Graph images | Structured data</p>
+          <p style="color: #6b7280; font-size: 0.95rem;"><strong>Performance :</strong> Image optimization (WebP) | CDN global | Cache strategy | GZIP</p>
+
+          <h4>Impact 6 Mois Après</h4>
+          <ul class="services-list">
+            <li>Passage de 0 à 1ère page Google sur 50+ mots-clés locaux</li>
+            <li>Trafic organique multiplié par 12</li>
+            <li>+200 leads qualifiés par mois (vs 10 avant)</li>
+            <li>Diminution dépense AdWords de 60% (pas besoin autant de pub payante)</li>
+          </ul>
+
+          <p style="margin-top: 1.5rem; color: #2563eb; font-weight: 600;">✅ Contrat maintenance + évolutions signé | Budget SEO réduit grâce à organic</p>
+        </div>
+
+        <h2 style="margin-top: 3rem;">Autres Projets Représentatifs</h2>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>📱 Application Gestion Stock</h3>
+            <p><strong>Type :</strong> SaaS B2B | <strong>Stack :</strong> React + Node.js</p>
+            <p>Application interne pour PME logistique. 50 utilisateurs simultanés. Dashboard en temps réel. Export PDF/Excel.</p>
+            <p style="color: #10b981; font-weight: 600;">Uptime 99.8% en production</p>
+          </div>
+
+          <div class="card">
+            <h3>💼 Site Agence Conseil</h3>
+            <p><strong>Type :</strong> Site vitrine | <strong>Stack :</strong> Next.js + Headless CMS</p>
+            <p>6 pages, blog intégré, formulaire contact smart. Design personnalisé. Référencé en 3 mois sur 30 mots-clés.</p>
+            <p style="color: #10b981; font-weight: 600;">1er page Google sur 80% des mots-clés</p>
+          </div>
+
+          <div class="card">
+            <h3>🎨 E-Commerce Artisanat</h3>
+            <p><strong>Type :</strong> Boutique en ligne | <strong>Stack :</strong> Shopify + Integrations</p>
+            <p>Boutique artisanat créateurs. Intégration Instagram shop. Automatisation emails. Gestion multi-warehouse.</p>
+            <p style="color: #10b981; font-weight: 600;">+180% ventes première année</p>
+          </div>
+
+          <div class="card">
+            <h3>📊 Dashboard Analytics</h3>
+            <p><strong>Type :</strong> App interne | <strong>Stack :</strong> React + D3.js</p>
+            <p>Dashboard pour tracking KPIs clients. Real-time data. Exports rapides. 20+ reports préconfigurés.</p>
+            <p style="color: #10b981; font-weight: 600;">Utilisé par 100+ clients</p>
+          </div>
+
+          <div class="card">
+            <h3>🏥 Site Cabinet Médical</h3>
+            <p><strong>Type :</strong> Site vitrine + Prise RDV | <strong>Stack :</strong> Next.js</p>
+            <p>Site cabinet avec système de réservation intégré, RGPD compliant, bilingue FR/EN.</p>
+            <p style="color: #10b981; font-weight: 600;">500 patients actifs en ligne</p>
+          </div>
+
+          <div class="card">
+            <h3>🎓 Plateforme E-Learning</h3>
+            <p><strong>Type :</strong> SaaS | <strong>Stack :</strong> React + Node.js + Vidéo API</p>
+            <p>Plateforme formation en ligne. 50 cours. System certification. Progression tracking.</p>
+            <p style="color: #10b981; font-weight: 600;">1500 utilisateurs actifs</p>
+          </div>
+        </div>
+
+        <h2 style="margin-top: 3rem;">Pourquoi Ces Projets ?</h2>
+        <p>Je montre cette sélection parce que :</p>
+
+        <ul class="services-list">
+          <li><strong>Diversité :</strong> E-commerce, SaaS, refonte, MVP. Chaque contexte demande approche différente.</li>
+          <li><strong>Résultats mesurés :</strong> Pas juste "c'est beau". Des chiffres réels : trafic, conversions, CA.</li>
+          <li><strong>Complexité croissante :</strong> Du simple site vitrine au SaaS scalable. Je peux gérer tout.</li>
+          <li><strong>Satisfaction client :</strong> Tous ces clients sont en contrats long terme ou m'ont référé d'autres.</li>
+          <li><strong>Réalisme :</strong> Ces projets ont eu leurs défis (budget serré, délais courts, scope changeant). J'ai navigué tout ça.</li>
+        </ul>
+
+        <h2>Vous Avez Un Projet Similaire ?</h2>
+        <p>Votre situation ressemble à un de ces projets ? Ou c'est quelque chose de complètement différent ?</p>
+        <p>Parlons en détail. Première consultation gratuite, sans engagement.</p>
+      </div>
+    </section>
+
+    <section style="background: linear-gradient(135deg, #2563eb 0%, #f59e0b 100%); color: white;">
+      <div class="container" style="text-align: center;">
+        <h2 style="color: white;">Discutons de Votre Projet</h2>
+        <p>Vous avez une idée ? Un site à améliorer ? Une app à développer ?</p>
+        <a href="contact.html" class="btn">Prendre RDV Gratuit</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>À Propos</h3>
+        <p>Développeur freelance spécialisé en création et refonte de sites web performants depuis 2015.</p>
+        <div class="social-links">
+          <a href="https://linkedin.com/in/developpeur" target="_blank">in</a>
+          <a href="https://github.com/developpeur" target="_blank">⚙</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À Propos</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Villes</h3>
+        <ul>
+          <li><a href="developpeur-freelance-caen.html">Caen</a></li>
+          <li><a href="developpeur-freelance-lille.html">Lille</a></li>
+          <li><a href="developpeur-freelance-lyon.html">Lyon</a></li>
+          <li><a href="developpeur-freelance-paris.html">Paris</a></li>
+          <li><a href="developpeur-freelance-tours.html">Tours</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Ressources</h3>
+        <ul>
+          <li><a href="a-propos.html">À Propos</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Développeur Freelance. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>

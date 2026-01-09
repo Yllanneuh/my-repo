@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez votre développeur freelance. Formulaire de contact rapide pour demander un devis, une consultation ou échanger sur votre projet web.">
+  <meta name="keywords" content="contact développeur freelance, demander devis, consultation web, formulaire contact">
+  <meta name="author" content="Développeur Freelance">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Contactez un Développeur Freelance">
+  <meta property="og:description" content="Formulaire de contact pour obtenir un devis ou discuter de votre projet web.">
+  <meta property="og:url" content="https://developpeur-freelance.fr/contact.html">
+  <link rel="canonical" href="https://developpeur-freelance.fr/contact.html">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Contact Développeur Freelance | Devis Gratuit</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPoint",
+    "url": "https://developpeur-freelance.fr/contact.html",
+    "contactType": "Sales",
+    "telephone": "+33 6 XX XX XX XX",
+    "email": "contact@developpeur-freelance.fr",
+    "areaServed": "FR",
+    "availableLanguage": ["fr"]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">💻 Dev Freelance</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Accueil</a> > <strong>Contact</strong>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Contactez-Moi</h1>
+      <p>Parlons de votre projet web</p>
+    </div>
+  </section>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="grid grid-2">
+          <div>
+            <h2>Formulaire de Contact</h2>
+            <p>Remplissez le formulaire ci-dessous pour me contactez. Je vous répondrai dans les 24 heures.</p>
+
+            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+              <div class="form-group">
+                <label for="name">Nom *</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Téléphone</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+
+              <div class="form-group">
+                <label for="company">Entreprise</label>
+                <input type="text" id="company" name="company">
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Sujet *</label>
+                <select id="subject" name="subject" style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 4px; font-family: var(--font-main); font-size: 1rem;" required>
+                  <option value="">-- Sélectionnez --</option>
+                  <option value="Devis pour site vitrine">Devis pour site vitrine</option>
+                  <option value="Devis pour e-commerce">Devis pour e-commerce</option>
+                  <option value="Devis pour application web">Devis pour application web</option>
+                  <option value="Refonte de site existant">Refonte de site existant</option>
+                  <option value="Maintenance et support">Maintenance et support</option>
+                  <option value="Consultation et conseil">Consultation et conseil</option>
+                  <option value="Autre demande">Autre demande</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="budget">Budget estimé</label>
+                <select id="budget" name="budget" style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 4px; font-family: var(--font-main); font-size: 1rem;">
+                  <option value="">-- Non spécifié --</option>
+                  <option value="Moins de 1000€">Moins de 1000€</option>
+                  <option value="1000€ - 3000€">1000€ - 3000€</option>
+                  <option value="3000€ - 5000€">3000€ - 5000€</option>
+                  <option value="5000€ - 10000€">5000€ - 10000€</option>
+                  <option value="Plus de 10000€">Plus de 10000€</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required placeholder="Décrivez votre projet, objectifs, délais et contraintes..."></textarea>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 0;">
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">Envoyer ma demande</button>
+              </div>
+            </form>
+          </div>
+
+          <div>
+            <h2>Informations de Contact</h2>
+            
+            <div class="card">
+              <h3>Coordonnées</h3>
+              <p><strong>Téléphone :</strong><br><a href="tel:+33600000000">+33 6 XX XX XX XX</a></p>
+              <p><strong>Email :</strong><br><a href="mailto:contact@developpeur-freelance.fr">contact@developpeur-freelance.fr</a></p>
+              <p><strong>Localisation :</strong><br>France (interventions sur place ou distanciel)</p>
+            </div>
+
+            <div class="card">
+              <h3>Interventions Géographiques</h3>
+              <ul style="list-style: none; padding: 0;">
+                <li>✓ Caen (Normandie)</li>
+                <li>✓ Lille (Hauts-de-France)</li>
+                <li>✓ Lyon (Rhône-Alpes)</li>
+                <li>✓ Paris (Île-de-France)</li>
+                <li>✓ Tours (Centre-Val de Loire)</li>
+                <li>✓ Distanciel (partout en France)</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Délais de Réponse</h3>
+              <p><strong>Demande de contact :</strong> 24 heures maximum</p>
+              <p><strong>Devis :</strong> 48-72 heures selon complexité</p>
+              <p><strong>Premiers échanges :</strong> dans la semaine</p>
+            </div>
+
+            <div class="card">
+              <h3>Suivez-Moi</h3>
+              <p>Retrouvez-moi sur les réseaux professionnels :</p>
+              <div class="social-links">
+                <a href="https://linkedin.com/in/developpeur" target="_blank" title="LinkedIn">in</a>
+                <a href="https://github.com/developpeur" target="_blank" title="GitHub">⚙</a>
+              </div>
+            </div>
+
+            <div class="card" style="background-color: #e8f4fd; border-left-color: #0066cc;">
+              <h3>💡 Conseil</h3>
+              <p>Avant de me contacter, préparez :</p>
+              <ul style="margin: 0; padding-left: 1rem;">
+                <li>Objectif du projet</li>
+                <li>Public cible</li>
+                <li>Fonctionnalités souhaités</li>
+                <li>Budget approximatif</li>
+                <li>Délais envisagés</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="background-color: #f9f9f9;">
+      <div class="container">
+        <h2>Questions Avant de Me Contacter</h2>
+
+        <div class="faq-item">
+          <h4>Quel est votre délai de réponse ?</h4>
+          <p>Je réponds à tous les messages dans les 24 heures, du lundi au vendredi. Les demandes du week-end sont traitées dès le lundi matin.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4>Proposez-vous une consultation gratuite ?</h4>
+          <p>Oui, premier appel de 30 minutes est gratuit pour discuter de votre projet, vos objectifs et déterminer le meilleur approche.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4>Comment fonctionne la facturation ?</h4>
+          <p>Facturation progressive : 50% à la signature du devis, 50% à la livraison. Possibilité de fractionnement pour gros projets.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4>Travaillez-vous avec un contrat ?</h4>
+          <p>Oui, contrat professionnel obligatoire détaillant périmètre, délais, tarifs, conditions de maintenance. Protection mutuelle.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4>Comment se déroule un projet typique ?</h4>
+          <p>1) Brief et devis, 2) Design, 3) Développement, 4) Tests et révisions, 5) Lancement, 6) Support 30 jours. Environ 4-8 semaines selon complexité.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Other Services -->
+    <section>
+      <div class="container">
+        <h2>Autres Pages Utiles</h2>
+        <p>En attendant de vous répondre, consultez :</p>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Lire le Blog</h3>
+            <p>Conseils et guides pratiques sur le développement web, SEO et tendances digitales.</p>
+            <a href="blog.html" class="btn btn-primary" style="margin-top: 1rem;">Lire les articles</a>
+          </div>
+          <div class="card">
+            <h3>Services</h3>
+            <p>Découvrez tous les services proposés : sites web, e-commerce, applications, optimisation.</p>
+            <a href="index.html#services" class="btn btn-primary" style="margin-top: 1rem;">Voir les services</a>
+          </div>
+          <div class="card">
+            <h3>Interventions</h3>
+            <p>Consultez mes interventions par ville pour bénéficier d'un accompagnement local.</p>
+            <a href="index.html" class="btn btn-primary" style="margin-top: 1rem;">Voir les villes</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="background: linear-gradient(135deg, #0066cc 0%, #004399 100%); color: white;">
+      <div class="container" style="text-align: center;">
+        <h2 style="color: white;">Prêt à Discuter de Votre Projet ?</h2>
+        <p>N'attendez pas, contactez-moi dès aujourd'hui pour une première discussion gratuite !</p>
+        <a href="#" class="btn" onclick="document.querySelector('.form-group input').focus(); return false;">Commencer une conversation</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>À Propos</h3>
+        <p>Développeur freelance expérimenté spécialisé en création de sites web performants et orientés résultats.</p>
+        <div class="social-links">
+          <a href="https://linkedin.com/in/developpeur" target="_blank">in</a>
+          <a href="https://github.com/developpeur" target="_blank">⚙</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Villes</h3>
+        <ul>
+          <li><a href="developpeur-freelance-caen.html">Caen</a></li>
+          <li><a href="developpeur-freelance-lille.html">Lille</a></li>
+          <li><a href="developpeur-freelance-lyon.html">Lyon</a></li>
+          <li><a href="developpeur-freelance-paris.html">Paris</a></li>
+          <li><a href="developpeur-freelance-tours.html">Tours</a></li>
+          <li><a href="developpeur-freelance-distanciel.html">Distanciel</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Ressources</h3>
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Développeur Freelance. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>
